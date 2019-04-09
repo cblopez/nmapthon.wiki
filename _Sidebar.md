@@ -1,2 +1,2 @@
-- ### [**Home**](https://github.com/cblopez/nmapthon/wiki/Home-&-Instalation)
+- ### [**Home**](https://github.com/cblopez/nmapthon/wiki/Home)
 - ### [**Classes**](https://github.com/cblopez/nmapthon/wiki/Classes)
