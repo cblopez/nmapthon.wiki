@@ -22,4 +22,4 @@ When executin the `run()` method, several type of errors can pop, but all of the
 - When nmapthon cannot parse the nmap output, due to any type of nmap error that interrupted the execution. In this case, the `NmapScannerError` will print the nmap error.  
 - When no output from nmap is given. Should never happen but if it does, the `NmapScannerError` will print the nmap error.  
 
-**Any other type of error when calling the** `run()` **method could be some type of non permitted operation (execute with `sudo` or as admin), or the fact that the machine does not have the nmap installed.**
+**Any other type of error when calling the** `run()` **method could be some type of non permitted operation (execute with `sudo` or as admin), or the fact that the machine does not have nmap installed.**
