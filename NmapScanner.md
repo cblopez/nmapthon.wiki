@@ -14,7 +14,8 @@ The NmapScanner class takes `**kwargs` parameters for instantiation:
 **If no ports are specified, nmap will scan the default ports. As well as `targets`, this attribute has a setter:**  
 `scanner_instance.ports = range(1, 1025) # Yeah, you can use range()!`  
 - `arguments`: String containing every nmap parameter that we want to execute. For example `'-sV -Pn'`.  
-**Note: No `-d` or `-v` options allowed (That means no debugging or verbosity). The `-p` parameter is not allowed either, ports must be specified on instantiation or by the `ports` setter as explained above. No IP addresses will be allowed, targets must be specified on instantiation or by the `targets` setter as explained above.**  
+**Note: No `-d` or `-v` options allowed (That means no debugging or verbosity). The `-p` parameter is not allowed either, ports must be specified on instantiation or by the `ports` setter as explained above. No IP addresses will be allowed, targets must be specified on instantiation or by the `targets` setter as explained above.**`arguments` **has also a setter:**  
+`scanner_instance.arguments = '-sS -T2'`  
   
 ### Example  
 ```python  
