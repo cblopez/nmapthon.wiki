@@ -2,3 +2,4 @@
 - ## [**Classes**](https://github.com/cblopez/nmapthon/wiki/Classes)  
   - ### [**NmapScanner**](https://github.com/cblopez/nmapthon/wiki/NmapScanner)
     - #### [**Run the scanner**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Run)
+    - ### [**Simple scan information**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Simple-scan-information)
