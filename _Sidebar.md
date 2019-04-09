@@ -1,2 +1,3 @@
-- ### [**Home**](https://github.com/cblopez/nmapthon/wiki/Home)
-- ### [**Classes**](https://github.com/cblopez/nmapthon/wiki/Classes)
+- ## [**Home**](https://github.com/cblopez/nmapthon/wiki/Home)
+- ## [**Classes**](https://github.com/cblopez/nmapthon/wiki/Classes)  
+  - ### [**NmapScanner**](https://github.com/cblopez/nmapthon/wiki/NmapScanner)
