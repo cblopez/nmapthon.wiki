@@ -5,7 +5,7 @@ After running the scan, we can execute two primary methods to obtain the hosts f
 - `scanned_hosts()`: Returns a list of scanned hosts.  
 - `non_scanned_hosts()`: Returns a list with all the hosts that where specified on `targets` but did not appear on the nmap output, which means that they were not scanned.  
 
-Having the scanned hosts, we can get their state, reason al scan protocols:  
+Having the scanned hosts, we can get their state, reason al scanned protocols:  
 - `state(host:str)`: Returns the state of a given host.  
 - `reason(host:str`: Returns the reason why the host has a certain state.  
 - `all_protocols(host:str)`: **Yields** every protocol scanned for a given host.  
@@ -14,7 +14,7 @@ For a given host and protocol, we can also get the scanned and non scanned ports
 - `scanned_ports(host:str, protocol:str)`: Return a list of scanned ports for a given host and protocol.  
 - `non_scanned_ports(host:str, protocol:str`: Return a list of non scanned ports for a given host and protocol.  
 
-**This host, protocol and port related methods are just to enumerate. Head to the next sections to see more complex ones.**  
+**These host, protocol and port related methods are just to enumerate. Head to the next sections to see more complex ones.**  
 
 ### Host information example  
 ```python
