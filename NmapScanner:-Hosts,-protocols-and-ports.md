@@ -5,5 +5,34 @@ After running the scan, we can execute two primary methods to obtain the hosts f
 - `scanned_hosts()`: Returns a list of scanned hosts.  
 - `non_scanned_hosts()`: Returns a list with all the hosts that where specified on `targets` but did not appear on the nmap output, which means that they were not scanned.  
 
+Having the scanned hosts, we can get their state, reason al scan protocols:  
+- `state(host:str)`: Returns the state of a given host.  
+- `reason(host:str`: Returns the reason why the host has a certain state.  
+- `all_protocols(host:str)`: **Yields** every protocol scanned for a given host.  
+
+For a given host and protocol, we can also get the scanned and non scanned ports:  
+- `scanned_ports(host:str, protocol:str)`: Return a list of scanned ports for a given host and protocol.  
+- `non_scanned_ports(host:str, protocol:str`: Return a list of non scanned ports for a given host and protocol.  
+
+**This host, protocol and port related methods are just to enumerate. Head to the next sections to see more complex ones.**  
+
+### Host information example  
+```python
+import nmapthon as nm
+
+scanner = nm.NmapScanner(targets=['127.0.0.1', '192.168.1.99'], ports=[1,101], arguments='-sT')  
+scanner.run()
+
+# Get hosts that responded the scan
+host_that_responded = scanner.scanned_hosts()
+
+# Loop through protocols, for every scanned host and get other information
+for host in host_that_responded:
+    print("Host: {}\tState: {}\tReason: {}".format(host, scanner.state(host), scanner.reason(host))    
+    for proto in scanner.all_protocols():
+        for port in scanner.scanned_ports(host, proto):  
+            print("Port: {} responded to scan.'.format(port))
 
 
+
+```
