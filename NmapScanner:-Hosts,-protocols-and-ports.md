@@ -29,7 +29,7 @@ host_that_responded = scanner.scanned_hosts()
 # Loop through protocols, for every scanned host and get other information
 for host in host_that_responded:
     print("Host: {}\tState: {}\tReason: {}".format(host, scanner.state(host), scanner.reason(host))    
-    for proto in scanner.all_protocols():
+    for proto in scanner.all_protocols(proto):
         for port in scanner.scanned_ports(host, proto):  
             print("Port: {} responded to scan.'.format(port))
 
