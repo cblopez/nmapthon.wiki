@@ -3,7 +3,7 @@ Class for executing and parsing nmap scans.
   
 ## Instantiation  
 The NmapScanner class takes `**kwargs` parameters for instantiation:  
-- `name`: Specify the name of the NmapScanner. This could be used just to save a summary of is the instance scanning, or even assign a custom name to the scanner.  
+- `name`: Specify the name of the NmapScanner. This could be used just to save a summary of what is the instance scanning, or even assign a custom name to the scanner.  
 **Note: This name is really important for the ScanQueue class. In any other case using it or not is not a major fact.**  
    
 - `targets`: Specify the targets to scan in two different accepted formats: In str format, those targets can be a network/netmask like `'192.168.1.0/24`, a range like `'192.168.1.1-192.168.1.10'`, a number of individual targets separated by a comma like `'192.168.1.1,192.168.1.2'`, a single target like `'192.168.1.1'` or any combination between these options like `'192.168.1.1-192.168.1.10, 192.168.1.22'`. In list format, with every IP Address specified separately: `['192.168.1.1', '192.168.1.2', .... ]`.  
