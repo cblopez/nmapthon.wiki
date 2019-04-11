@@ -30,7 +30,7 @@ Script instance also have a custom `__str__` method:
 ```python  
 import nmapthon as nm  
 
-scanner = nm.NmapScanner(targets='192.168.1.0/24', ports='22,53,443', arguments='-sV -T4')
+scanner = nm.NmapScanner(targets='192.168.1.0/24', ports='22,53,443', arguments='-A -T4')
 scanner.run()  
 
 # for every host scanned  
