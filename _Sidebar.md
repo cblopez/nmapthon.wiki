@@ -5,4 +5,5 @@
     - #### [**Simple scan information**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Simple-scan-information)
     - #### [**Hosts, protocols and ports**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Hosts,-protocols-and-ports)
     - #### [**Services**](http://github.com/cblopez/nmapthon/wiki/NmapScanner:-Services)
-    - #### [**OS Detection**](http://github.com/cblopez/nmapthon/wiki/NmapScanner:-OS-Detection)
+    - #### [**OS Detection**](http://github.com/cblopez/nmapthon/wiki/NmapScanner:-OS-Detection)  
+    - #### [**Host scripts and Traceroute](https://github.com/cblopez/nmapthon/wiki/Host-Scripts-and-Traceroute)
