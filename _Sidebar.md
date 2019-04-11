@@ -4,3 +4,4 @@
     - #### [**Run the scanner**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Run)
     - #### [**Simple scan information**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Simple-scan-information)
     - #### [**Hosts, protocols and ports**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Hosts,-protocols-and-ports)
+    - ### [**Services**](http://github.com/cblopez/nmapthon/wiki/NmapScanner:-Services)
