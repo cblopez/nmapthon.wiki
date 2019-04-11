@@ -1,3 +1,0 @@
-# AsyncNmapScanner  
-  
-## Running the scan  
