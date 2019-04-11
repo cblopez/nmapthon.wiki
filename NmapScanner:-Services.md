@@ -40,7 +40,7 @@ for host in scanner.scanned_hosts():
         # for each scanned port  
         for port in scanner.scanned_ports(host, proto):
             # Get service object  
-            service = scanner.service(host, protocol, port)  
+            service = scanner.service(host, proto, port)  
             if service is not None:  
                 print("Service name: {}".format(service.name))  
                 print("Service product: {}".format(service.product))  
@@ -70,7 +70,7 @@ for host in scanner.scanned_hosts():
         # for each scanned port  
         for port in scanner.scanned_ports(host, proto):
             # Get service information  
-            service, service_info = scanner.standard_service_info(host, protocol, port)
+            service, service_info = scanner.standard_service_info(host, proto, port)
             if service is not None:  
                 print("Service: {}\tInfo: {}".format(service, service_info))
 
