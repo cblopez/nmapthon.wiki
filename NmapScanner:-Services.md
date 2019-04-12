@@ -13,10 +13,10 @@ Executing the function `service(host:str, protocol:str, port:int,str)` will retu
 - `extrainfo`: Return extra information about the product.  
   
 We can also get all CPEs associated with that service:  
-- `all_cpes`: Return a list containing all the CPEs from a service.  
+- `all_cpes()`: Return a list containing all the CPEs from a service.  
   
 Last but not least, we can get all the scripts information that were launched against that particular service:  
-- `all_scripts`: **Yields** every script name and output from every script that was launched agaisnt that service.  
+- `all_scripts()`: **Yields** every script name and output from every script that was launched agaisnt that service.  
   
 Service instances can be used as list objects, which allows scripts management, for example:  
 - `service_instance[script_name]`: Return the output from a given script name.  
