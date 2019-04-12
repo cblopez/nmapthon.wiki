@@ -17,7 +17,7 @@ example.scanner.run()
 Please head to the next sections to know how to manage all the information gathered from the scan.  
 
 ## Errors  
-When executin the `run()` method, several type of errors can pop, but all of them are raised by the same Exception: `NmapScannerError`. The situations when this Exception could come out are: 
+When executing the `run()` method, several type of errors can pop, but all of them are raised by the same Exception: `NmapScannerError`. The situations when this Exception could come out are: 
 - No targets to scan are specified.  
 - When nmapthon cannot parse the nmap output, due to any type of nmap error that interrupted the execution. In this case, the `NmapScannerError` will print the nmap error.  
 - When no output from nmap is given. Should never happen but if it does, the `NmapScannerError` will print the nmap error.  
