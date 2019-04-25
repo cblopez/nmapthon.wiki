@@ -8,7 +8,7 @@ After running the scan, we can execute two primary methods to obtain the hosts f
 To get the **hostnames** associated with a particular host:  
 - `hostnames(host:str)`: Returns a list with all the hostnames from a host.
 
-Having the scanned hosts, we can get their state, reason al scanned protocols:  
+Having the scanned hosts, we can get their state, reason and scanned protocols:  
 - `state(host:str)`: Returns the state of a given host.  
 - `reason(host:str)`: Returns the reason why the host has a certain state.  
 - `all_protocols(host:str)`: **Yields** every protocol scanned for a given host.  
