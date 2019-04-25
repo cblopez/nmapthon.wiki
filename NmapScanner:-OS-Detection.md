@@ -16,7 +16,7 @@ scanner.run()
 # Notice that '127.0.0.1' can be used without expecting an NmapScanError  
 # localhost should always responde.
 for os_match, acc in scanner.os_matches('127.0.0.1'):
-    print('OS Match: {}\tAccuracy:{}%%'.format(os_match, acc))
+    print('OS Match: {}\tAccuracy:{}%'.format(os_match, acc))
 
 fingerprint = scanner.os_fingerprint('127.0.0.1')
 if fingerprint is not None:
