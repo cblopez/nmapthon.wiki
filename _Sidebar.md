@@ -8,4 +8,5 @@
     - #### [**OS Detection**](http://github.com/cblopez/nmapthon/wiki/NmapScanner:-OS-Detection)  
     - #### [**Host scripts and Traceroute**](https://github.com/cblopez/nmapthon/wiki/NmapScanner:-Host-Scripts-and-Traceroute)  
   - ### [**AsyncNmapScanner**](https://github.com/cblopez/nmapthon/wiki/AsyncNmapScanner)  
-    - #### [**Run the scanner**](https://github.com/cblopez/nmapthon/wiki/AsyncNmapScanner:-Run-the-scan)
+    - #### [**Run the scanner**](https://github.com/cblopez/nmapthon/wiki/AsyncNmapScanner:-Run-the-scan)  
+    - #### [**Properties and methods**](https://github.com/cblopez/nmapthon/wiki/AsyncNmapScanner:-Properties-and-Methods)
