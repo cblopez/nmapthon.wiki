@@ -7,7 +7,7 @@
 - `finished_succesfully`: Returns `True` if the scan finished with no fatal errors. `False` if not.  
   
 If `mute_errors=True` is used, you can get the Exception raised when muted:  
-- `fatal_error()`: Returns an NmapScanError with the information from the Exception raised.
+- `fatal_error()`: Returns an `NmapScanError` with the information from the Exception raised that was muted. If no `mute_errors=True` was set, it will return None, but you will have anyways an `NmapScanError` raised on your program.
   
 ## Example 1  
 ```python  
