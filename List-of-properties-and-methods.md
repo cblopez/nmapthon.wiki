@@ -3,6 +3,7 @@
 ## NmapScanner  
 Here is a complete list of attributes and methods from the ´NmapScanner´ class.  
   
+### NmapScanner: Properties  
 | Property  | Return type | Description |  
 | --------- | ----------- | ----------- |  
 | `name` | `str`, `None` | Name of the scanner, `None` if no name was set on instantiation. |    
@@ -21,4 +22,25 @@ Here is a complete list of attributes and methods from the ´NmapScanner´ class
 | `scanned_protocols_info`* | `dict`, `None` | Dictionary containing simple information about services scanned. |  
 | `finished` | `bool` | Flag set to `True` if scanner was executed and done, `False` if not |  
   
-__*Need to execute the__ `run()` __method before using this property, otherwise they will all return__ `None`__.__
+__*Need to execute the__ `run()` __method before using this property, otherwise it will return__ `None`__.__  
+  
+  
+### NmapScanner: Setters  
+| Setter  | Value type | Description |  
+| ------- | ---------- | ----------- |  
+| `name` | `str` | Set the name of the scanner | 
+| `ports` | `str`, `list` | Set the ports to scan |  
+| `targets` | `str`, `list` | Set the targets` IPs to scan |  
+| `arguments` | `str` | Set the arguments to use by the scan. No `-p`, `-v` or `-d` allowed |  
+  
+  
+### NmapScanner: Methods  
+| Method | Return type | Description |  
+| ------ | ----------- | ----------- |  
+| `run()` | - | Start scanning. |  
+| `raw_data()`* | `dict` | Return a complex dictionary containing all the output information (**not recommended**). |  
+| `scanned_hosts()`* | `list` | Return a list of all hosts that responded to the scan. |  
+| `non_scanned_hosts()`* | `list` | Return a list of all hosts that did not respond to the scan. |  
+| `state(host:str)`* | `str` | Return the state of a given host. |  
+  
+__*Need to execute the__ `run()` __method before using this property, otherwise it will return__ `None`__.__  
