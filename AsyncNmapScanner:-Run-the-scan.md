@@ -6,6 +6,9 @@
 - `wait()`: Blocks the program execution until the scan finishes.  
 - `finished_succesfully`: Returns `True` if the scan finished with no fatal errors. `False` if not.  
   
+If `mute_errors=True` is used, you can get the Exception raised when muted:  
+- `fatal_error()`: Returns an NmapScanError with the information from the Exception raised.
+  
 ## Example 1  
 ```python  
 import nmapthon as nm  
@@ -38,5 +41,5 @@ scanner.wait()
   
 # Check if it was not successful  
 if not scanner.finished_succesfully():  
-    print("Uh oh! Something went wrong!")  
+    print("Uh oh! Something went wrong!\nPopped error:\n{}".format(scanner.fatal_error()))  
 ```
