@@ -73,4 +73,4 @@ The `AsyncNmapScanner` class has the same methods as the `NmapScanner` class, pl
 | `finished_successfully()` | `bool` | Returns `True` if the scan was launched and it has finished successfully, `False` if not. |  
 | `fatal_error()`* | `NmapScanError` | Returns the `Exception` raised on the scan execution, in case `finished_successfully()` is `False` and the `mute_errors=True` `kwarg` was used. |  
   
-__*Need to execute the__ `run()` __method before using this method.  
+__*Need to execute the__ `run()` __method before using this method.__  
