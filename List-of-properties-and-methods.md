@@ -66,7 +66,8 @@ The `AsyncNmapScanner` class has the same properties as the `NmapScanner` class.
   
 ### AsyncNmapScanner: Methods  
 The `AsyncNmapScanner` class has the same methods as the `NmapScanner` class, plus the following:  
-| Method | Return type | Description |  
+  
+| Method  | Return type | Description |  
 | ------ | ----------- | ----------- |  
 | `is_running()`* | `bool` | Returns `True` if the scan is running, `False` if not. |  
 | `wait()`* | - | Freezes the application execution until the scan finishes. |  
