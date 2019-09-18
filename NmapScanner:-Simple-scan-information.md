@@ -12,7 +12,7 @@ After calling the `run()` method, the `NmapScanner` instance will have several p
 - `end_time`: Get the human-readable date and hour from when the scan finished.  
 - `finished`: Boolean flag that tells if the scan has finished.  
 
-**In adition, there is a very important property called the `tolerant_errors` property. That returns a string with nmap errors that may happen but let the scan finish.**  
+**In adition, there is a very important property called the `tolerant_errors` property. That returns a string with nmap errors that happened but let the scan finish.**  
 
 **Important: If any of this properties is accessed before calling the `run()` method, they will return `None`.**  
 
