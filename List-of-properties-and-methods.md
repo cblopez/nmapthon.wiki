@@ -22,7 +22,7 @@ Here is a complete list of attributes and methods from the ´NmapScanner´ class
 | `scanned_protocols_info`* | `dict`, `None` | Dictionary containing simple information about services scanned. |  
 | `finished` | `bool` | Flag set to `True` if scanner was executed and done, `False` if not |  
   
-__*Need to execute the__ `run()` __method before using this property, otherwise it will return__ `None`__.__  
+__*Need to execute the__ `run()` __method before using this property, otherwise it will return__ `None` __.__ 
   
   
 ### NmapScanner: Setters  
