@@ -22,13 +22,13 @@ On the other hand, `kwargs` are:
 import nmapthon as nm  
 
 # This instantiates a scanner for localhost and Service Detection on default ports
-scanner = nm.NmapScanner(targets='127.0.0.1', arguments='-sV')
+scanner = nm.NmapScanner('127.0.0.1', arguments='-sV')
 
 # This one scans 3 hosts at maximum speed and with script launching, OS detection and Service Detection  
-scanner = nm.NmapScanner(targets=['192.168.1.1', '192.168.1.11', '192.168.1.34'], arguments='-A -T4')
+scanner = nm.NmapScanner(['192.168.1.1', '192.168.1.11', '192.168.1.34'], arguments='-A -T4')
 
 # This one scans localhost, SYN scan for the first 200 ports. His name is 'Mapy'  
-scanner = nm.NmapScanner(name='Mapy', targets='127.0.0.1', ports=range(1,201))
+scanner = nm.NmapScanner('127.0.0.1', name='Mapy', ports=range(1,201))
 ```
 ### Errors  
 During instantiation, some errors can be raised:  
