@@ -10,7 +10,7 @@ If OS detection was performed (for example, by using `'-O'` or `'-A'`), you can 
 ```python  
 import nmapthon as nm  
 
-scanner = nm.NmapScanner(targets='127.0.0.1', arguments='-O --osscan-guess')
+scanner = nm.NmapScanner('127.0.0.1', arguments='-O --osscan-guess')
 scanner.run()
 
 # Notice that '127.0.0.1' can be used without expecting an NmapScanError  
