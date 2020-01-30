@@ -20,7 +20,7 @@ After calling the `run()` method, the `NmapScanner` instance will have several p
 ```python  
 import nmapthon as nm
 
-scanner = nm.NmapScanner(target='192.168.1.0/24', ports='1-1024', arguments='-sS')  
+scanner = nm.NmapScanner('192.168.1.0/24', ports='1-1024', arguments='-sS')  
 scanner.run()  
 
 # If program reaches this point, we can get the properties.  
