@@ -24,7 +24,7 @@ For a given host and protocol, we can also get the scanned and non scanned ports
 ```python
 import nmapthon as nm
 
-scanner = nm.NmapScanner(targets=['127.0.0.1', '192.168.1.99'], ports=[1,101], arguments='-sT')  
+scanner = nm.NmapScanner(['127.0.0.1', '192.168.1.99'], ports=[1,101], arguments='-sT')  
 scanner.run()
 
 # Get hosts that responded the scan
