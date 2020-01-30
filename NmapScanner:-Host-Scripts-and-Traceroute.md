@@ -23,7 +23,7 @@ A `TraceHop` instance has four basic properties to access its information:
 ```python  
 import nmapthon as nm  
 
-scanner = nm.NmapScanner(targets='192.168.1.1-192.168.1.112', arguments='-A')  
+scanner = nm.NmapScanner('192.168.1.1-192.168.1.112', arguments='-A')  
 scanner.run()
 
 for host in scanner.scanned_hosts():  
@@ -36,7 +36,7 @@ for host in scanner.scanned_hosts():
 ```python  
 import nmapthon as nm  
 
-scanner = nm.NmapScanner(targets='85.65.234.12', arguments='--traceroute')  
+scanner = nm.NmapScanner('85.65.234.12', arguments='--traceroute')  
 scanner.run()  
   
 if '85.65.234.12' in scanner.scanned_hosts():  
