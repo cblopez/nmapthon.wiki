@@ -14,7 +14,7 @@ If `mute_errors=True` is used, you can get the Exception raised when muted:
 import nmapthon as nm  
 import time  
   
-scanner = nm.AsyncNmapScanner(targets='192.168.1.2', ports=range(1,10001), arguments='-sS -sU')  
+scanner = nm.AsyncNmapScanner('192.168.1.2', ports=range(1,10001), arguments='-sS -sU')  
 scanner.run()  
   
 # Do something while it executes  
@@ -31,7 +31,7 @@ if not scanner.finished_succesfully():
 ```python  
 import nmapthon as nm  
   
-scanner = nm.AsyncNmapScanner(targets='192.168.1.2', ports=range(1,10001), arguments='-sS -sU')  
+scanner = nm.AsyncNmapScanner('192.168.1.2', ports=range(1,10001), arguments='-sS -sU')  
 scanner.run()  
   
 # Do something and block execution until finishes
