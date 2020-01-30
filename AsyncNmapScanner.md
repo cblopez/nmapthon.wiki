@@ -9,7 +9,7 @@ Instantiating `AsyncNmapScanner` has the same `kwargs` as the `NmapScanner` clas
 ```python  
 import nmapthon as nm  
   
-async_scanner = nm.AsyncNmapScanner(targets='10.126.65.0/23', ports='21,22,100-200', arguments='-sV -n -T4')  
+async_scanner = nm.AsyncNmapScanner('10.126.65.0/23', ports='21,22,100-200', arguments='-sV -n -T4')  
   
 # Async Scanner with error muting  
 async_scanner = nm.AsyncNmapScanner(targets='192.168.1.30', arguments='-A -T4', mute_errors=True)
